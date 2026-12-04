@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T12:32:00.000Z",
+  "title": "Design System: 提货单转报关单草单",
+  "extensions": {
+    "colorMeta": {
+      "rail": { "role": "primary", "displayName": "夜班蓝", "canonical": "#0c2744" },
+      "gold": { "role": "secondary", "displayName": "压边金", "canonical": "#d9a441" },
+      "sw-blue": { "role": "primary", "displayName": "单一窗口蓝", "canonical": "#1677ff" },
+      "sw-req": { "role": "neutral", "displayName": "必填黄", "canonical": "#fff6b0" },
+      "sw-sys": { "role": "neutral", "displayName": "返填灰", "canonical": "#ececec" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "空态标题", "purpose": "工作说明" },
+      "paper": { "displayName": "JG01 宋体", "purpose": "海关打印版" }
+    },
+    "shadows": [
+      { "name": "sw-sheet", "value": "0 10px 28px rgba(20, 40, 70, 0.12)", "purpose": "单一窗口草单纸" },
+      { "name": "jg01-sheet", "value": "0 12px 28px rgba(0, 0, 0, 0.18)", "purpose": "JG01 纸面" }
+    ],
+    "breakpoints": [
+      { "name": "stack", "value": "980px" },
+      { "name": "narrow", "value": "640px" }
+    ],
+    "narrative": {
+      "northStar": "海关夜班台",
+      "rules": ["Draft Color Rule: 黄灰白只表示填制状态"]
+    }
+  }
+}
